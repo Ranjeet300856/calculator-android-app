@@ -304,7 +304,7 @@ fun CalculatorScreen(modifier: Modifier = Modifier) {
     val list15 = listOf(customButtonColors3, customButtonColors3, customButtonColors3, customButtonColors2)
 
     val onButtonClick = {
-        digit: String ->
+            digit: String ->
         if (digit in "0".."9") {
             if (isResultDisplayed) {
                 expression = digit
