@@ -24,6 +24,20 @@ The application provides a simple interface for performing basic arithmetic calc
 - **IDE:** Android Studio
 - **Build System:** Gradle (Kotlin DSL)
 
+## Screenshots
+
+### Calculator - Multiplication
+![Calculator Multiplication](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(414).png)
+
+### Calculator - Calculation
+![Calculator Calculation](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(415).png)
+
+### Calculator - Addition
+![Calculator Addition](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(416).png)
+
+### Calculator - Default Interface
+![Calculator Default](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(417).png)
+
 ## Project Structure
 
 Calculator/
