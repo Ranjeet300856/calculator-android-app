@@ -26,16 +26,16 @@ The application provides a simple interface for performing basic arithmetic calc
 
 ## Screenshots
 
-### Calculator - Multiplication
+### Calculator - Default Interface
 ![Calculator Multiplication](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(414).png)
 
-### Calculator - Calculation
+### Calculator - Addition
 ![Calculator Calculation](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(415).png)
 
-### Calculator - Addition
+### Calculator - Multiplication
 ![Calculator Addition](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(416).png)
 
-### Calculator - Default Interface
+### Calculator - Calculation
 ![Calculator Default](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(417).png)
 
 ## Project Structure
