@@ -38,31 +38,6 @@ The application provides a simple interface for performing basic arithmetic calc
 ### Calculator - Calculation
 ![Calculator Default](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(417).png)
 
-## Project Structure
-```text
-Calculator/
-│
-├── .idea/
-├── app/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/com/example/calculator/
-│   │       │   ├── ui/theme/
-│   │       │   ├── Icons.kt
-│   │       │   └── MainActivity.kt
-│   │       ├── res/
-│   │       └── AndroidManifest.xml
-│   └── build.gradle.kts
-│
-├── gradle/
-├── .gitignore
-├── build.gradle.kts
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-└── settings.gradle.kts
-```
-
 ## How to Run
 
 1. Clone this repository:
