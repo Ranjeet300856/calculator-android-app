@@ -39,7 +39,7 @@ The application provides a simple interface for performing basic arithmetic calc
 ![Calculator Default](AndroidStudioProjects/Calculator/screenshots/Screenshot%20(417).png)
 
 ## Project Structure
-```
+```text
 Calculator/
 │
 ├── .idea/
